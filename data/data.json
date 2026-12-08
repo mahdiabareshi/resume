@@ -1,11 +1,246 @@
 {
   "_v": 2,
-  "projects": null,
-  "skills": null,
-  "timeline": null,
+  "visits": {},
+  "projects": [
+    {
+      "title": {
+        "fa": "کافه تریسا",
+        "en": "Trisa Café"
+      },
+      "short": {
+        "fa": "سایت کامل کافه — منو، سبد خرید، رزرو میز",
+        "en": "Full café site — menu, cart, reservation"
+      },
+      "cat": "web",
+      "cats": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "year": "۱۴۰۴",
+      "icon": "fa-solid fa-mug-hot",
+      "g1": "#8f7fe8",
+      "g2": "#332b63",
+      "desc": {
+        "fa": "وب‌سایت کامل کافه تریسا با منوی تعاملی، سبد خرید، رزرو میز و ده‌ها افکت انیمیشنی SVG — یک پروژه‌ی فرانت‌اند واقعی و کامل.",
+        "en": "A complete café website: interactive menu, cart, reservations and dozens of SVG effects — a real full frontend project."
+      },
+      "links": {
+        "source": "gh"
+      },
+      "embed": "project/trisa.html",
+      "soon": false
+    },
+    {
+      "title": {
+        "fa": "بوتیک آنلاین شاپ",
+        "en": "Online Shop Boutique"
+      },
+      "short": {
+        "fa": "فروشگاه آنلاین بوتیک — ویترین محصولات، سبد خرید و ثبت سفارش",
+        "en": "Boutique online shop — products, cart & ordering"
+      },
+      "cat": "web",
+      "cats": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "year": "۱۴۰۴",
+      "icon": "fa-solid fa-bag-shopping",
+      "g1": "#ff6b9d",
+      "g2": "#2a0e1c",
+      "desc": {
+        "fa": "فروشگاه آنلاین بوتیک با ویترین محصولات، سبد خرید تعاملی و ثبت سفارش — طراحی مدرن و کاملاً واکنش‌گرا.",
+        "en": "An online boutique shop with product showcase, interactive cart and order flow — modern, fully responsive design."
+      },
+      "links": {
+        "source": "gh"
+      },
+      "embed": "",
+      "soon": false
+    },
+    {
+      "title": {
+        "fa": "آهن‌پیچ",
+        "en": "Ahan Pich"
+      },
+      "short": {
+        "fa": "وب‌سایت فروشگاه ابزار و یراق‌آلات — معرفی محصولات و خدمات",
+        "en": "Hardware store website — products & services"
+      },
+      "cat": "web",
+      "cats": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "year": "۱۴۰۴",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "g1": "#ff9f43",
+      "g2": "#3a2409",
+      "desc": {
+        "fa": "وب‌سایت فروشگاه آهن‌پیچ با معرفی محصولات، خدمات و راه‌های ارتباطی — سبک صنعتی، منظم و واکنش‌گرا.",
+        "en": "Ahan Pich hardware store website with products, services and contact — clean, organized and responsive."
+      },
+      "links": {
+        "source": "gh",
+        "site": "https://mahdiabareshi.github.io/ahan-pich/"
+      },
+      "embed": "",
+      "soon": false
+    }
+  ],
+  "skills": [
+    {
+      "name": {
+        "fa": "HTML، CSS، JavaScript",
+        "en": "HTML, CSS, JS"
+      },
+      "en": "HTML, CSS, JS",
+      "icon": "fa-brands fa-js",
+      "c": "#ffd60a",
+      "cat": "fe",
+      "tip": {
+        "fa": "از ساخت صفحات ریسپانسیو با Flex و Grid تا منطق کامل سمت کلاینت: DOM، رویدادها، Fetch و API — دقیقاً مثل همین سایت.",
+        "en": "From responsive pages with Flex & Grid to full client-side logic: DOM, events, Fetch & APIs — just like this site."
+      }
+    },
+    {
+      "name": {
+        "fa": "React",
+        "en": "React"
+      },
+      "en": "React",
+      "icon": "fa-brands fa-react",
+      "c": "#61dafb",
+      "cat": "fe",
+      "tip": {
+        "fa": "کامپوننت‌های قابل‌استفاده‌ی مجدد، Hooks و اپلیکیشن‌های تک‌صفحه‌ای.",
+        "en": "Reusable components, Hooks and single-page apps."
+      }
+    },
+    {
+      "name": {
+        "fa": "Node.js",
+        "en": "Node.js"
+      },
+      "en": "Node.js",
+      "icon": "fa-brands fa-node-js",
+      "c": "#68a063",
+      "cat": "be",
+      "tip": {
+        "fa": "سرور و API با Express، دیتابیس و احراز هویت.",
+        "en": "Servers & APIs with Express, databases and auth."
+      }
+    },
+    {
+      "name": {
+        "fa": "Python",
+        "en": "Python"
+      },
+      "en": "Python",
+      "icon": "fa-brands fa-python",
+      "c": "#4b8bbe",
+      "cat": "be",
+      "tip": {
+        "fa": "اسکریپت‌نویسی، اتوماسیون و ساخت ربات.",
+        "en": "Scripting, automation and bots."
+      }
+    },
+    {
+      "name": {
+        "fa": "Git و GitHub",
+        "en": "Git & GitHub"
+      },
+      "en": "Git & GitHub",
+      "icon": "fa-brands fa-git-alt",
+      "c": "#f05033",
+      "cat": "tl",
+      "tip": {
+        "fa": "مدیریت نسخه‌ها و انتشار پروژه‌ها.",
+        "en": "Version control and publishing."
+      }
+    },
+    {
+      "name": {
+        "fa": "SQL و دیتابیس",
+        "en": "SQL & Databases"
+      },
+      "en": "SQL & Databases",
+      "icon": "fa-solid fa-database",
+      "c": "#3ddc97",
+      "cat": "be",
+      "tip": {
+        "fa": "طراحی جداول، کوئری‌نویسی و اتصال دیتابیس.",
+        "en": "Schema design, queries and DB wiring."
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "when": {
+        "fa": "۱۴۰۲",
+        "en": "2023"
+      },
+      "icon": "fa-solid fa-seedling",
+      "h": {
+        "fa": "شروع ماجراجویی با کد",
+        "en": "The journey begins"
+      },
+      "p": {
+        "fa": "اولین آشنایی با HTML و CSS — از همون لحظه فهمیدم این مسیر منه.",
+        "en": "First meeting with HTML & CSS — I knew right away this was my path."
+      }
+    },
+    {
+      "when": {
+        "fa": "۱۴۰۳",
+        "en": "2024"
+      },
+      "icon": "fa-solid fa-mug-hot",
+      "h": {
+        "fa": "ساخت کافه تریسا",
+        "en": "Building Trisa Café"
+      },
+      "p": {
+        "fa": "کامل‌ترین پروژه‌ی فرانت‌اند من — منو، سبد خرید و رزرو میز با ده‌ها افکت.",
+        "en": "My most complete frontend project — menu, cart and reservations with dozens of effects."
+      }
+    },
+    {
+      "when": {
+        "fa": "۱۴۰۴",
+        "en": "2025"
+      },
+      "icon": "fa-solid fa-id-card",
+      "h": {
+        "fa": "ساخت رزومه‌ی آنلاین",
+        "en": "Building this resume"
+      },
+      "p": {
+        "fa": "همین سایتی که توش هستی — با ترمینال تعاملی و دوزبانه!",
+        "en": "The site you're on — with an interactive terminal and bilingual UI!"
+      }
+    },
+    {
+      "when": {
+        "fa": "الان",
+        "en": "Now"
+      },
+      "icon": "fa-solid fa-rocket",
+      "h": {
+        "fa": "مسیر فول‌استک",
+        "en": "The full-stack path"
+      },
+      "p": {
+        "fa": "یادگیری عمیق جاوااسکریپت؛ بعدش React و Node.js — و بازسازی پروژه‌ها از صفر.",
+        "en": "Deep-diving JavaScript; next React and Node.js — and rebuilding projects from scratch."
+      }
+    }
+  ],
   "texts": {},
   "avail": "open",
-  "accent": 1,
-  "siteName": "mahdi dev",
-  "visits": {}
+  "accent": 0,
+  "siteName": "mahdi dev"
 }
