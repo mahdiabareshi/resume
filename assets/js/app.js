@@ -183,7 +183,7 @@ const EN = {
   "adm.f.leadFa":"Hero sentence — Persian","adm.f.leadEn":"Hero sentence — English",
 };
 const T = {
-  fa:{copied:"آیدی تلگرام کپی شد ✅",copyFail:"کپی نشد! آیدی: ",projSoon:"این پروژه به زودی منتشر می‌شود 🚀",empty:"پروژه‌ای در این دسته نیست — به زودی اضافه می‌شود 🚀",tagSoon:"به زودی",live:"دموی زنده",view:"مشاهده‌ی سایت",demo:"دمو آنلاین",src:"سورس‌کد",video:"ویدیوی معرفی",notPub:"هنوز منتشر نشده",pdfHint:"توی پنجره‌ی چاپ، مقصد رو Save as PDF انتخاب کن 🖨️",langSet:"زبان سایت عوض شد 🌐",
+  fa:{copied:"آیدی تلگرام کپی شد ✅",copyFail:"کپی نشد! آیدی: ",projSoon:"این پروژه به زودی منتشر می‌شود 🚀",empty:"پروژه‌ای در این دسته نیست — به زودی اضافه می‌شود 🚀",tagSoon:"به زودی",live:"دموی زنده",view:"مشاهده‌ی سایت",visit:"مشاهده سایت",demo:"دمو آنلاین",src:"سورس‌کد",video:"ویدیوی معرفی",notPub:"هنوز منتشر نشده",pdfHint:"توی پنجره‌ی چاپ، مقصد رو Save as PDF انتخاب کن 🖨️",langSet:"زبان سایت عوض شد 🌐",
     more:"نمایش بیشتر",less:"نمایش کمتر",
     showPw:"نمایش رمز",hidePw:"پنهان",
     termHelp:"سلام! من ترمینال تعاملی رزومه‌ی مهدی هستم 👋\n\nاینجا می‌تونی با سایت صحبت کنی: مهارت‌ها رو ببینی، پروژه‌ها رو لیست کنی، دموی کافه رو باز کنی و حتی تم و رنگ سایت رو از همین‌جا عوض کنی!\n\nدستورها:\n  help ............. همین راهنما\n  about ............ مهدی کیه؟\n  skills ........... لیست مهارت‌ها\n  projects ......... لیست پروژه‌ها\n  open trisa ....... باز کردن دموی کافه!\n  whoami ........... تو کی هستی؟\n  neofetch ......... مشخصات سیستم\n  theme dark|light . تغییر تم\n  color 1-7 ........ تغییر رنگ سایت\n  contact .......... تلگرام و گیت‌هاب\n  clear ............ پاک کردن صفحه\n  sudo hire-me ..... ??? (امتحان کن!)\n  exit ............. بستن ترمینال",
@@ -193,7 +193,7 @@ const T = {
     termColor:(n)=>`رنگ ${n} فعال شد 🎨`,termHire:"دسترسی کامل داده شد! رزومه رو همین‌جا ببین 😎",
     termBye:"خب، خدانگهدار 👋",termClear:"صفحه پاک شد ✨",
     termOpenMiss:"پروژه پیدا نشد — امتحان کن: open trisa",termOpening:(x)=>`در حال باز کردن ${x} ...`},
-  en:{copied:"Telegram ID copied ✅",copyFail:"Copy failed! ID: ",projSoon:"This project will be published soon 🚀",empty:"No projects in this category yet — coming soon 🚀",tagSoon:"Soon",live:"Live demo",view:"View site",demo:"Live Demo",src:"Source",video:"Intro Video",notPub:"Not published yet",pdfHint:"In the print window choose Save as PDF 🖨️",langSet:"Language switched 🌐",
+  en:{copied:"Telegram ID copied ✅",copyFail:"Copy failed! ID: ",projSoon:"This project will be published soon 🚀",empty:"No projects in this category yet — coming soon 🚀",tagSoon:"Soon",live:"Live demo",view:"View site",visit:"Visit Site",demo:"Live Demo",src:"Source",video:"Intro Video",notPub:"Not published yet",pdfHint:"In the print window choose Save as PDF 🖨️",langSet:"Language switched 🌐",
     more:"Show more",less:"Show less",
     showPw:"Show password",hidePw:"Hide",
     termHelp:"Hi! I'm the interactive terminal of Mehdi's resume 👋\n\nHere you can talk to the site: list skills, browse projects, open the café demo and even switch theme & colors!\n\nCommands:\n  help ............. this guide\n  about ............ who is Mehdi\n  skills ........... list skills\n  projects ......... list projects\n  open trisa ....... open the cafe demo!\n  whoami ........... who are you?\n  neofetch ......... system info\n  theme dark|light . switch theme\n  color 1-7 ........ accent color\n  contact .......... telegram & github\n  clear ............ clear screen\n  sudo hire-me ..... ??? (try it!)\n  exit ............. close terminal",
@@ -245,7 +245,7 @@ const FILTERS = [
 const PROJECTS = [
   {title:{fa:"کافه تریسا",en:"Trisa Café"},short:{fa:"سایت کامل کافه — منو، سبد خرید، رزرو میز",en:"Full café site — menu, cart, reservation"},cat:"web",cats:["HTML","CSS","JavaScript"],year:"۱۴۰۴",icon:"fa-solid fa-mug-hot",g1:"#8f7fe8",g2:"#332b63",desc:{fa:"وب‌سایت کامل کافه تریسا با منوی تعاملی، سبد خرید، رزرو میز و ده‌ها افکت انیمیشنی SVG — یک پروژه‌ی فرانت‌اند واقعی و کامل.",en:"A complete café website: interactive menu, cart, reservations and dozens of SVG effects — a real full frontend project."},links:{source:"gh"},embed:"project/trisa.html",soon:false},
   {title:{fa:"بوتیک آنلاین شاپ",en:"Online Shop Boutique"},short:{fa:"فروشگاه آنلاین بوتیک — ویترین محصولات، سبد خرید و ثبت سفارش",en:"Boutique online shop — products, cart & ordering"},cat:"web",cats:["HTML","CSS","JavaScript"],year:"۱۴۰۴",icon:"fa-solid fa-bag-shopping",g1:"#ff6b9d",g2:"#2a0e1c",desc:{fa:"فروشگاه آنلاین بوتیک با ویترین محصولات، سبد خرید تعاملی و ثبت سفارش — طراحی مدرن و کاملاً واکنش‌گرا.",en:"An online boutique shop with product showcase, interactive cart and order flow — modern, fully responsive design."},links:{source:"gh"},embed:"",soon:false},
-  {title:{fa:"آهن‌پیچ",en:"Ahan Pich"},short:{fa:"وب‌سایت فروشگاه ابزار و یراق‌آلات — معرفی محصولات و خدمات",en:"Hardware store website — products & services"},cat:"web",cats:["HTML","CSS","JavaScript"],year:"۱۴۰۴",icon:"fa-solid fa-screwdriver-wrench",g1:"#ff9f43",g2:"#3a2409",desc:{fa:"وب‌سایت فروشگاه آهن‌پیچ با معرفی محصولات، خدمات و راه‌های ارتباطی — سبک صنعتی، منظم و واکنش‌گرا.",en:"Ahan Pich hardware store website with products, services and contact — clean, organized and responsive."},links:{source:"gh"},embed:"",soon:false},
+  {title:{fa:"آهن‌پیچ",en:"Ahan Pich"},short:{fa:"وب‌سایت فروشگاه ابزار و یراق‌آلات — معرفی محصولات و خدمات",en:"Hardware store website — products & services"},cat:"web",cats:["HTML","CSS","JavaScript"],year:"۱۴۰۴",icon:"fa-solid fa-screwdriver-wrench",g1:"#ff9f43",g2:"#3a2409",desc:{fa:"وب‌سایت فروشگاه آهن‌پیچ با معرفی محصولات، خدمات و راه‌های ارتباطی — سبک صنعتی، منظم و واکنش‌گرا.",en:"Ahan Pich hardware store website with products, services and contact — clean, organized and responsive."},links:{source:"gh",site:"https://mahdiabareshi.github.io/ahan-pich/"},embed:"",soon:false},
 ];
 
 /* ═══ CMS data + state ═══ */
@@ -287,45 +287,113 @@ async function apiCall(qs, opts) {
   const j = await r.json().catch(() => ({}));
   return { status: r.status, j };
 }
+
+/* ═══ حالت گیت‌هاب پیجس — پنل ادمین بدون PHP ═══
+   • هیچ توکنی در کد ذخیره نیست؛ مدیر خودش توکن را در پنل وارد می‌کند
+     و توکن فقط در localStorage مرورگرِ خودش می‌ماند
+   • اعتبارسنجی توکن با API خود گیت‌هاب انجام می‌شود (دسترسی push به این مخزن)
+   • ذخیره‌ی محتوا = کامیت data/data.json در همین مخزن → پیجس دوباره بیلد می‌شود */
+const GH = (() => {
+  let owner = "mahdiabareshi", repo = "resume";
+  try {
+    const h = location.hostname;
+    if (h.endsWith(".github.io")) {
+      owner = h.slice(0, -".github.io".length);
+      const seg = (location.pathname.split("/").find(Boolean) || "").replace(/\.html?$/i, "");
+      if (seg) repo = seg;
+    }
+  } catch (e) {}
+  const KEY = "mehdi-gh-token";
+  let token = null, branch = "main", authed = false;
+  const headers = (tok) => ({ Authorization: "Bearer " + tok, Accept: "application/vnd.github+json" });
+  async function validate(tok) {
+    const r = await fetch(`https://api.github.com/repos/${owner}/${repo}`, { headers: headers(tok), cache: "no-store" });
+    if (!r.ok) return null;
+    const j = await r.json().catch(() => null);
+    if (!j || !(j.permissions && j.permissions.push)) return null;
+    branch = j.default_branch || "main";
+    return j;
+  }
+  function use(tok) { token = tok; authed = true; }
+  function reset() { token = null; authed = false; }
+  async function login(tok) { const j = await validate(tok); if (j) use(tok); return authed; }
+  async function save(payload) {
+    if (!authed) throw new Error("no_token");
+    const api = `https://api.github.com/repos/${owner}/${repo}/contents/data/data.json`;
+    let sha = null;
+    try {
+      const r = await fetch(api + "?ref=" + encodeURIComponent(branch), { headers: headers(token), cache: "no-store" });
+      if (r.ok) { const j = await r.json(); sha = j.sha || null; }
+    } catch (e) {}
+    const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(payload, null, 2))));
+    const body = { message: "admin panel: update site content", content: b64, branch: branch };
+    if (sha) body.sha = sha;
+    const r = await fetch(api, { method: "PUT", headers: Object.assign(headers(token), { "Content-Type": "application/json" }), body: JSON.stringify(body) });
+    if (!r.ok) throw new Error("github_" + r.status);
+    return true;
+  }
+  return { owner, repo, validate, use, reset, login, save, mode: () => authed, branch: () => branch, tokenKey: KEY };
+})();
+
+/* اعمال داده‌ی محتوا — هم از سرور PHP و هم از data/data.json در حالت استاتیک */
+function applyServerData(d) {
+  if (Array.isArray(d.projects)) cmsData.projects = d.projects;
+  if (Array.isArray(d.skills)) cmsData.skills = d.skills;
+  if (Array.isArray(d.timeline)) cmsData.timeline = d.timeline;
+  if (d.texts && typeof d.texts === "object") cmsData.texts = Object.assign({}, cmsData.texts, d.texts);
+  cmsSave();
+  if (typeof d.avail === "string" && AVAIL_STATES[d.avail]) store.set(AVAIL_KEY, d.avail);
+  if (typeof d.siteName === "string" && d.siteName) { SITE.en = d.siteName; store.set(SITENAME_KEY, d.siteName); }
+  if (Number.isFinite(+d.accent) && ACCENTS[+d.accent]) store.set("mehdi-accent", String(+d.accent));
+  /* رندر مجدد همه‌چیز با داده‌های جدید */
+  setAccent(parseInt(store.get("mehdi-accent") ?? "0", 10) || 0, false);
+  applyDynamicTexts(); renderSkills(); renderProjects(); renderTimeline(); renderValues();
+  renderContact(); renderSocialLinks(); applyAvail(store.get(AVAIL_KEY) || "open"); applyLang();
+  if (typeof htFillForm === "function") htFillForm();
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+}
 async function apiBoot() {
   try {
     const { status, j } = await apiCall("?action=ping");
-    if (status !== 200 || !j || !j.ok) return;
-    API.online = true;
-    const { j: ld } = await apiCall("?action=load");
-    const d = ld && ld.ok ? ld.data : null;
-    if (d) {
-      if (Array.isArray(d.projects)) cmsData.projects = d.projects;
-      if (Array.isArray(d.skills)) cmsData.skills = d.skills;
-      if (Array.isArray(d.timeline)) cmsData.timeline = d.timeline;
-      if (d.texts && typeof d.texts === "object") cmsData.texts = Object.assign({}, cmsData.texts, d.texts);
-      cmsSave();
-      if (typeof d.avail === "string" && AVAIL_STATES[d.avail]) store.set(AVAIL_KEY, d.avail);
-      if (typeof d.siteName === "string" && d.siteName) { SITE.en = d.siteName; store.set(SITENAME_KEY, d.siteName); }
-      if (Number.isFinite(+d.accent) && ACCENTS[+d.accent]) store.set("mehdi-accent", String(+d.accent));
-      /* رندر مجدد همه‌چیز با داده‌های سرور */
-      setAccent(parseInt(store.get("mehdi-accent") ?? "0", 10) || 0, false);
-      applyDynamicTexts(); renderSkills(); renderProjects(); renderTimeline(); renderValues();
-      renderContact(); renderSocialLinks(); applyAvail(store.get(AVAIL_KEY) || "open"); applyLang();
-      if (typeof htFillForm === "function") htFillForm();
-      if (window.ScrollTrigger) ScrollTrigger.refresh();
+    if (status === 200 && j && j.ok) {
+      API.online = true;
+      const { j: ld } = await apiCall("?action=load");
+      const d = ld && ld.ok ? ld.data : null;
+      if (d) applyServerData(d);
+      fetch("api.php?action=track", { method: "POST", headers: { "X-Requested-With": "fetch" } }).catch(() => {});
+      return;
     }
-    fetch("api.php?action=track", { method: "POST", headers: { "X-Requested-With": "fetch" } }).catch(() => {});
-  } catch (e) { /* آفلاین — localStorage */ }
+  } catch (e) { /* بک‌اند PHP نیست — ادامه به حالت استاتیک */ }
+  /* حالت استاتیک (گیت‌هاب پیجس): محتوای کامیت‌شده توسط پنل ادمین از data/data.json خوانده می‌شود */
+  try {
+    const r = await fetch("data/data.json", { cache: "no-store" });
+    if (r.ok) { const d = await r.json(); if (d && typeof d === "object") applyServerData(d); }
+  } catch (e) { /* فایل نبود — همان پیش‌فرض‌ها */ }
 }
 async function syncServer() {
-  if (!API.online) return;
+  /* ⬅ از state می‌فرستیم (نه cmsData) — تا محتوای پیش‌فرضِ نمایش‌داده‌شده هم ذخیره شود
+     و اولین ذخیره از هندلرهای جانبی (رنگ/نام/وضعیت) داده‌ی خالی کامیت نکند */
+  const payload = {
+    projects: state.projects, skills: state.skills, timeline: state.timeline,
+    texts: cmsData.texts || {},
+    avail: store.get(AVAIL_KEY) || "open",
+    accent: parseInt(store.get("mehdi-accent") ?? "0", 10) || 0,
+    siteName: SITE.en,
+  };
+  if (API.online) {
+    try {
+      const { status } = await apiCall("?action=save", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      if (status === 401) toast("نشست ادمین منقضی شده — دوباره وارد شو ⚠️", "warn");
+    } catch (e) {}
+    return;
+  }
+  /* حالت استاتیک: اگر ادمین با توکن گیت‌هاب وارد شده باشد، محتوا در مخزن کامیت می‌شود
+     (بازدیدکننده‌ی عادی هیچ چیزی ذخیره نمی‌کند) */
+  if (!GH.mode()) return;
   try {
-    const body = JSON.stringify({
-      projects: cmsData.projects ?? null, skills: cmsData.skills ?? null, timeline: cmsData.timeline ?? null,
-      texts: cmsData.texts || {},
-      avail: store.get(AVAIL_KEY) || "open",
-      accent: parseInt(store.get("mehdi-accent") ?? "0", 10) || 0,
-      siteName: SITE.en,
-    });
-    const { status } = await apiCall("?action=save", { method: "POST", headers: { "Content-Type": "application/json" }, body });
-    if (status === 401) toast("نشست ادمین منقضی شده — دوباره وارد شو ⚠️", "warn");
-  } catch (e) {}
+    await GH.save(Object.assign({ _v: 2, visits: {} }, payload));
+    toast("روی گیت‌هاب ذخیره شد ✅ — بعد از ری‌بیلد پیجس (۱ تا ۲ دقیقه) برای همه اعمال می‌شود", "ok");
+  } catch (e) { toast("ذخیره روی گیت‌هاب ناموفق بود ⚠️ (" + (e && e.message ? e.message : "خطا") + ")", "warn"); }
 }
 
 /* ═══ شبکه‌های اجتماعی + اطلاعات تماس — همه از پنل ادمین قابل تنظیم ═══ */
@@ -739,6 +807,7 @@ function openProject(p) {
   const src = Lk.source === "gh" ? GITHUB.url : Lk.source;
   let html = "";
   if (p.embed) html += `<button class="mini-btn pri" data-embed><i class="fa-solid fa-play"></i> ${t("view")}</button>`;
+  if (hasLink(Lk.site)) html += `<a class="mini-btn pri" href="${esc(Lk.site)}" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> ${t("visit")}</a>`;
   if (hasLink(Lk.demo)) html += `<a class="mini-btn pri" href="${Lk.demo}" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> ${t("demo")}</a>`;
   if (hasLink(src)) html += `<a class="mini-btn" href="${src}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ${t("src")}</a>`;
   if (hasLink(Lk.video)) html += `<a class="mini-btn" href="${Lk.video}" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> ${t("video")}</a>`;
@@ -956,7 +1025,7 @@ function updateProgress() {
 addEventListener("scroll", updateProgress, { passive: true });
 updateProgress();
 const pre = document.getElementById("preloader");
-setTimeout(() => { pre.classList.add("done"); setTimeout(() => pre.remove(), 600); }, 1300);
+setTimeout(() => { pre.classList.add("done"); setTimeout(() => pre.remove(), 600); }, 300);
 
 (function particles() {
   const canvas = document.getElementById("particles");
@@ -1053,15 +1122,17 @@ document.querySelectorAll(".side-logo").forEach((logo) => {
   });
 });
 
-/* ⬅ حالت مودال: ورود / تعیین رمز (بار اول) / آفلاین */
+/* ⬅ حالت مودال: ورود / تعیین رمز (بار اول) / استاتیک (توکن گیت‌هاب) / آفلاین */
 function lgMode(mode) {
   document.getElementById("lgLoginBox").hidden = mode !== "login";
   document.getElementById("lgSetupBox").hidden = mode !== "setup";
+  document.getElementById("lgStaticBox").hidden = mode !== "static";
   document.getElementById("lgOfflineBox").hidden = mode !== "offline";
   document.getElementById("lgErr").textContent = "";
   document.getElementById("lgOk").textContent = "";
   document.getElementById("suErr").textContent = "";
-  const focusId = mode === "setup" ? "suPass1" : "lgPass";
+  document.getElementById("ghErr").textContent = "";
+  const focusId = mode === "setup" ? "suPass1" : mode === "static" ? "ghTok" : "lgPass";
   setTimeout(() => { const el = document.getElementById(focusId); if (el && mode !== "offline") el.focus(); }, 100);
 }
 
@@ -1069,7 +1140,21 @@ async function openLogin() {
   loginModal.classList.add("open");
   document.body.style.overflow = "hidden";
   if (window.lenis) window.lenis.stop();
-  if (!API.online) { lgMode("offline"); return; }
+  if (!API.online) {
+    /* حالت استاتیک (گیت‌هاب پیجس) — ورود با توکن گیت‌هاب؛ توکن معتبرِ ذخیره‌شده مستقیم وارد پنل می‌شود */
+    const saved = store.get(GH.tokenKey);
+    lgMode("static");
+    if (saved) {
+      const err = document.getElementById("ghErr");
+      err.textContent = "در حال بررسی توکن ذخیره‌شده…";
+      try {
+        if (await GH.login(saved)) { closeLogin(); openAdmin(); toast("خوش اومدی رئیس 👑", "ok"); return; }
+        store.del(GH.tokenKey);
+      } catch (e) {}
+      err.textContent = "توکن ذخیره‌شده دیگر معتبر نیست — توکن جدید را وارد کن";
+    }
+    return;
+  }
   try {
     const { status, j } = await apiCall("?action=auth");
     if (status === 200 && j && j.ok) {
@@ -1170,6 +1255,36 @@ document.getElementById("suGo").addEventListener("click", trySetup);
 ["suPass1", "suPass2"].forEach((id) =>
   document.getElementById(id).addEventListener("keydown", (e) => { if (e.key === "Enter") trySetup(); }));
 
+/* ═══ ورود در حالت استاتیک (گیت‌هاب پیجس) — با توکن گیت‌هاب ═══ */
+async function tryStaticLogin() {
+  const inp = document.getElementById("ghTok");
+  const err = document.getElementById("ghErr");
+  err.textContent = "";
+  const tok = (inp.value || "").trim();
+  if (!tok) { err.textContent = "توکن را وارد کن"; return; }
+  const btn = document.getElementById("ghGo");
+  btn.disabled = true;
+  err.textContent = "در حال بررسی توکن…";
+  try {
+    if (await GH.login(tok)) {
+      store.set(GH.tokenKey, tok);
+      inp.value = "";
+      closeLogin();
+      sess.set("mehdi-admin", "1");
+      API.authed = true;
+      openAdmin();
+      toast("خوش اومدی رئیس 👑 — تغییرات در مخزن گیت‌هاب ذخیره می‌شود", "ok");
+    } else {
+      err.textContent = "توکن نامعتبر است یا دسترسی نوشتن (Contents: write) به مخزن ندارد";
+    }
+  } catch (e) {
+    err.textContent = "اتصال به گیت‌هاب برقرار نشد — اینترنت را چک کن و دوباره امتحان کن";
+  }
+  btn.disabled = false;
+}
+document.getElementById("ghGo").addEventListener("click", tryStaticLogin);
+document.getElementById("ghTok").addEventListener("keydown", (e) => { if (e.key === "Enter") tryStaticLogin(); });
+
 /* ═══ پنل ادمین ═══ */
 function openAdmin() {
   work = JSON.parse(JSON.stringify({ projects: state.projects, skills: state.skills, timeline: state.timeline }));
@@ -1199,6 +1314,7 @@ document.getElementById("aView").addEventListener("click", closeAdmin);
 document.getElementById("aLogout").addEventListener("click", () => {
   sess.del("mehdi-admin");
   API.authed = false;
+  if (GH.mode()) { store.del(GH.tokenKey); GH.reset(); } /* حالت گیت‌هاب: توکن هم پاک می‌شود */
   if (API.online) apiCall("?action=logout", { method: "POST" }).catch(() => {});
   closeAdmin();
   toast("از پنل خارج شدی 👋", "info");
@@ -1572,7 +1688,7 @@ if (sideToggle) {
 
 applyLang();
 initHeroTerm();
-setTimeout(playHeroTermIntro, 1450); /* بعد از محو شدن preloader */
+setTimeout(playHeroTermIntro, 450); /* بعد از محو شدن preloader */
 
 /* ═══════════ ⛔ EASTER_EGGS: ترمینال + بابل + کد کونامی ⛔ ═══════════ */
 if (EASTER_EGGS) {
@@ -1827,7 +1943,7 @@ if (EASTER_EGGS) {
     document.querySelectorAll(".values-list").forEach((el) => el.classList.add("in"));
 
     /* ⬅ ورود هیرو — شروع بعد از محو شدن preloader؛ حرکت‌های بزرگ‌تر و کشیده‌تر */
-    gsap.timeline({ delay: 1.3, defaults: { ease: "power3.out" } })
+    gsap.timeline({ delay: 0.35, defaults: { ease: "power3.out" } })
       .from(".hero .kicker", { y: 36, opacity: 0, duration: 1.0, clearProps: "transform" }, 0)
       .from(".hero h1", { y: 52, opacity: 0, duration: 1.15, clearProps: "transform" }, 0.12)
       .from(".typer-line", { y: 30, opacity: 0, duration: 0.9, clearProps: "transform" }, 0.4)

@@ -176,7 +176,7 @@ body.light .ht-head{background:#232a3a}
 .skill-pill .tip .cat.be{background:rgba(61,220,151,.1);color:var(--gr);border-color:rgba(61,220,151,.3)}
 .skill-pill .tip .cat.tl{background:rgba(139,124,255,.1);color:var(--pu);border-color:rgba(139,124,255,.3)}
 .skill-pill .tip p{color:var(--text-secondary);font-size:.79rem;line-height:1.9;margin:0}
-.skills-more{margin-top:14px;margin-inline:auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:11px 26px;border-radius:50px;cursor:pointer;background:linear-gradient(180deg,rgba(69,185,255,.12),rgba(139,124,255,.08));border:1px solid rgba(69,185,255,.42);color:var(--sk);font-family:inherit;font-weight:800;font-size:.86rem;transition:transform .25s,box-shadow .25s,border-color .25s,background .25s,color .25s;box-shadow:0 6px 20px rgba(69,185,255,.10)}
+.skills-more{margin-top:14px;margin-inline:auto;display:flex;align-items:center;justify-content:center;gap:9px;padding:11px 26px;border-radius:10px;cursor:pointer;background:linear-gradient(180deg,rgba(69,185,255,.12),rgba(139,124,255,.08));border:1px solid rgba(69,185,255,.42);color:var(--sk);font-family:inherit;font-weight:800;font-size:.86rem;transition:transform .25s,box-shadow .25s,border-color .25s,background .25s,color .25s;box-shadow:0 6px 20px rgba(69,185,255,.10)}
 .skills-more:hover{transform:translateY(-3px);border-color:var(--sk);box-shadow:0 14px 34px rgba(69,185,255,.30);background:rgba(69,185,255,.16);color:#061423}
 .skills-more:active{transform:translateY(-1px)}
 .skills-more i{transition:transform .3s}

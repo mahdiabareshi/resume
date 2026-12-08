@@ -379,6 +379,16 @@
           <div class="a-err" id="suErr"></div>
           <button class="a-btn pri" id="suGo" style="width:100%;justify-content:center;padding:12px;margin-top:6px"><i class="fa-solid fa-key"></i> <span>ساخت رمز و ورود</span></button>
         </div>
+        <!-- فرم ورود در حالت استاتیک (گیت‌هاب پیجس) — با توکن گیت‌هاب؛ هیچ توکنی در کد ذخیره نیست -->
+        <div id="lgStaticBox" hidden>
+          <div class="a-ok" style="display:block;margin-bottom:10px;line-height:2">سایت روی <b>گیت‌هاب پیجس</b> بالا آمده — برای باز کردن پنل، توکن گیت‌هاب با دسترسی نوشتن به مخزن <b>resume</b> را وارد کن. توکن فقط در مرورگر خودت ذخیره می‌شود و هیچ‌جای کد قرار نمی‌گیرد.</div>
+          <label class="a-lbl" for="ghTok">توکن گیت‌هاب (Fine-grained PAT)</label>
+          <input class="a-in ltr" id="ghTok" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" style="text-align:left;direction:ltr" />
+          <button class="pw-eye" type="button" data-eye="ghTok"><i class="fa-regular fa-eye"></i> <span>نمایش رمز</span></button>
+          <div class="a-err" id="ghErr"></div>
+          <button class="a-btn pri" id="ghGo" style="width:100%;justify-content:center;padding:12px"><i class="fa-solid fa-right-to-bracket"></i> بررسی و ورود به پنل</button>
+          <p style="font-size:.72rem;color:var(--text-secondary);line-height:2;margin:12px 0 0">راهنمای ساخت توکن: گیت‌هاب ← <b>Settings ← Developer settings ← Fine-grained tokens</b> ← مخزن <b>resume</b> را انتخاب کن و دسترسی <b>Contents: Read and write</b> بده.</p>
+        </div>
         <!-- پیام وقتی بک‌اند PHP در دسترس نیست -->
         <div id="lgOfflineBox" hidden>
           <div class="a-err" style="display:block;line-height:2">پنل مدیریت فقط وقتی سایت روی هاست (با PHP) بالا باشد کار می‌کند.</div>
